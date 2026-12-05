@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17352f">
+  <meta name="description" content="An 18-week strength and endurance plan for a 25K trail race with 5,000 feet of climbing.">
+  <title>Ridgeline | 25K Trail Training Plan</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#weekly-plan">Skip to the training plan</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Ridgeline training plan home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 42 42">
+            <path d="M4 31 16 11l7 11 5-7 10 16H4Z"></path>
+            <path d="m12 18 4 2 3-4M25 21l3 2 2-2"></path>
+          </svg>
+        </span>
+        <span class="brand-type"><strong>RIDGELINE</strong><small>25K TRAIL PLAN</small></span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#weekly-plan">Your week</a>
+        <a href="#strength">Strength</a>
+        <a href="#progression">18-week build</a>
+        <button class="print-button" id="print-button" type="button">Print plan <span aria-hidden="true">↗</span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow light"><span class="status-dot"></span> RACE DAY · APRIL 17, 2027</p>
+        <h1>Take the long<br>way <em>up.</em></h1>
+        <p class="hero-description">An 18-week build for strong legs, steady miles, and a big day on the trail. Hike the climbs. Find your rhythm. Enjoy the view.</p>
+        <a class="primary-link" href="#weekly-plan">Explore the plan <span aria-hidden="true">↓</span></a>
+        <div class="hero-stats" aria-label="Race targets">
+          <div><strong>25K</strong><span>TRAIL DISTANCE</span></div>
+          <div><strong>5,000 ft</strong><span>CLIMBING</span></div>
+          <div><strong>18</strong><span>TRAINING WEEKS</span></div>
+        </div>
+      </div>
+      <div class="hero-art" role="img" aria-label="Illustration of a trail winding up a mountain">
+        <div class="sun"></div>
+        <svg class="mountain-art" viewBox="0 0 620 500" aria-hidden="true">
+          <path class="ridge ridge-back" d="M0 350 115 205l56 70 100-153 85 121 66-77 198 184v150H0Z"></path>
+          <path class="ridge ridge-mid" d="m0 382 119-123 83 77 103-155 91 119 74-65 150 142v118H0Z"></path>
+          <path class="ridge ridge-front" d="m0 425 133-81 85 48 116-106 72 69 91-50 123 67v118H0Z"></path>
+          <path class="trail-line" d="M455 500c-32-53-104-39-95-94 8-47 83-23 74-74-7-39-65-31-54-75 7-28 47-38 62-58"></path>
+          <path class="contour" d="M18 453c74-48 141 35 218-4s87-82 155-50 114 2 189-35"></path>
+          <path class="contour" d="M13 477c78-45 146 39 226 1s88-74 151-47 125 7 211-29"></path>
+        </svg>
+        <div class="art-label"><span>THE ROUTE AHEAD</span><strong>One week at a time.</strong></div>
+        <div class="art-elevation"><span>UP</span><strong>5,000'</strong></div>
+      </div>
+    </section>
+
+    <section class="toolkit section-wrap" aria-labelledby="toolkit-heading">
+      <div class="section-heading compact">
+        <p class="eyebrow">YOUR TRAINING TOOLKIT</p>
+        <h2 id="toolkit-heading">Good training, wherever you are.</h2>
+        <p>Use the best option for the day. Take sessions outdoors and onto trails when weather and trail conditions permit; switch to indoor equipment when they don't.</p>
+      </div>
+      <div class="toolkit-grid">
+        <article class="toolkit-card"><span class="toolkit-number">01</span><h3>Full gym</h3><p>Free weights, machines, and space for two focused strength sessions.</p></article>
+        <article class="toolkit-card"><span class="toolkit-number">02</span><h3>Indoor climbs</h3><p>Treadmill incline and StairMaster for reliable uphill work in any weather.</p></article>
+        <article class="toolkit-card"><span class="toolkit-number">03</span><h3>Home kit</h3><p>8 lb weights, green resistance bands, and a stretching rope for short movement breaks.</p></article>
+        <article class="toolkit-card"><span class="toolkit-number">04</span><h3>Outside, when ready</h3><p>Walks, hikes, and trail sessions when conditions are safe and comfortable.</p></article>
+      </div>
+    </section>
+
+    <section class="plan-section" id="weekly-plan" aria-labelledby="week-heading">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <p class="eyebrow">THE WEEKLY RHYTHM</p>
+          <h2 id="week-heading">A clear plan for every day.</h2>
+          <p>Choose a week to see its exact sessions. Keep easy days easy, take the recovery days, and adjust for weather or how your body feels.</p>
+        </div>
+
+        <div class="week-control">
+          <div class="week-control-top">
+            <div>
+              <label for="week-select">PLAN WEEK</label>
+              <div class="week-select-row">
+                <button class="step-button" id="week-prev" type="button" aria-label="Previous week">←</button>
+                <select id="week-select" aria-label="Choose a training week"></select>
+                <button class="step-button" id="week-next" type="button" aria-label="Next week">→</button>
+              </div>
+            </div>
+            <div class="week-phase">
+              <span id="week-phase">FOUNDATION</span>
+              <strong id="week-dates">December 14-20, 2026</strong>
+            </div>
+            <div class="week-progress-wrap">
+              <div class="progress-label"><span id="week-number">WEEK 1 OF 18</span><span id="progress-value">6%</span></div>
+              <div class="progress-track" role="progressbar" aria-label="Plan progress" aria-valuemin="1" aria-valuemax="18" aria-valuenow="1" id="progress-track"><span id="progress-bar"></span></div>
+            </div>
+          </div>
+          <p class="week-focus" id="week-focus" aria-live="polite"></p>
+        </div>
+
+        <div class="day-grid" id="day-cards" aria-live="polite"></div>
+        <p class="section-note"><strong>Effort guide:</strong> Most aerobic work should feel conversational. Hike steep climbs; jog only comfortable sections. If fatigue or soreness builds, repeat or reduce a week instead of making up missed work.</p>
+      </div>
+    </section>
+
+    <section class="progression-section section-wrap" id="progression" aria-labelledby="progression-heading">
+      <div class="section-heading">
+        <p class="eyebrow">THE 18-WEEK BUILD</p>
+        <h2 id="progression-heading">Build. Recover. Rise.</h2>
+        <p>Long outings gradually add time on feet and climbing, with recovery weeks built in. Select any week to open its daily plan.</p>
+      </div>
+      <div class="progression-grid" id="progression-grid" aria-label="Select a week in the training progression"></div>
+      <div class="progression-legend">
+        <span><i class="legend-dot foundation"></i> Foundation</span>
+        <span><i class="legend-dot build"></i> Build</span>
+        <span><i class="legend-dot recover"></i> Recovery</span>
+        <span><i class="legend-dot peak"></i> Peak / taper</span>
+      </div>
+      <p class="progression-footnote">Mileage and elevation are target ranges, not quotas. Start near the lower end; don't push both to the top of their ranges in the same week. On outings longer than about 90 minutes, practice the food and fluids you expect to use on race day.</p>
+    </section>
+
+    <section class="strength-section" id="strength" aria-labelledby="strength-heading">
+      <div class="section-wrap">
+        <div class="section-heading light-heading">
+          <p class="eyebrow light">TWO GYM SESSIONS EACH WEEK</p>
+          <h2 id="strength-heading">Build strength for the climb<br>and the way down.</h2>
+          <p>Start with two sets per movement for the first two weeks. Keep 2-3 good reps in reserve; use a controlled range of motion and never train to failure.</p>
+        </div>
+        <div class="strength-grid">
+          <article class="strength-card">
+            <div class="strength-card-top"><span class="session-tag">MONDAY · GYM A</span><span class="session-length">35-45 MIN</span></div>
+            <h3>Squat + step</h3>
+            <ol>
+              <li><span>Squat or leg press</span><b>2-3 × 6-10</b></li>
+              <li><span>Step-up or reverse lunge</span><b>2 × 6-8 / side</b></li>
+              <li><span>Standing calf raise</span><b>2 × 10-15</b></li>
+              <li><span>Seated row or lat pulldown</span><b>2 × 8-12</b></li>
+              <li><span>Pallof press</span><b>2 × 8-12 / side</b></li>
+            </ol>
+            <p>Warm up for 5-8 minutes first. Choose one option in each line and keep every rep smooth.</p>
+          </article>
+          <article class="strength-card">
+            <div class="strength-card-top"><span class="session-tag">FRIDAY · GYM B</span><span class="session-length">35-45 MIN</span></div>
+            <h3>Hinge + control</h3>
+            <ol>
+              <li><span>Romanian deadlift</span><b>2-3 × 6-10</b></li>
+              <li><span>Low, controlled step-down</span><b>2 × 6-8 / side</b></li>
+              <li><span>Hamstring curl</span><b>2 × 8-12</b></li>
+              <li><span>Chest press</span><b>2 × 8-12</b></li>
+              <li><span>Dead bug</span><b>2 × 8-10 / side</b></li>
+            </ol>
+            <p>Use a stable step and a slow lower. Keep this session moderate so your legs feel ready for Sunday.</p>
+          </article>
+        </div>
+        <div class="home-note">
+          <span class="home-note-icon" aria-hidden="true">+</span>
+          <div><strong>Short home movement breaks are optional.</strong><p>One or two 5-10 minute bouts when fresh: bodyweight squats, light band walks, calf raises, dead bugs, or light hip hinges with the 8 lb weights. Skip them when tired or the day before a long outing. Use the stretching rope gently; no bouncing or pulling into pain.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="guardrails section-wrap" aria-labelledby="guardrails-heading">
+      <div class="guardrail-icon" aria-hidden="true">↗</div>
+      <div><p class="eyebrow">A FEW GOOD RULES</p><h2 id="guardrails-heading">Consistency beats hero days.</h2></div>
+      <ul>
+        <li>Take two recovery days each week.</li>
+        <li>Keep the long outing easy; hike the steep parts.</li>
+        <li>Repeat or reduce a week if recovery is slipping.</li>
+        <li>Stop or adjust for pain, not ordinary effort.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">R</span><span class="brand-type"><strong>RIDGELINE</strong><small>ONE WEEK AT A TIME</small></span></a>
+      <p>25K trail plan · April 17, 2027</p>
+      <a href="#top" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
