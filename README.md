@@ -4,7 +4,7 @@ A week-by-week training plan for a 25K trail race with approximately 5,000 ft of
 
 The public training site:
 
-[25K Trail Race Training Plan](https://howardginsburg.github.io/fitness-coaching-log/)
+[25K Trail Race Training Plan](https://howardginsburg.github.io/25k-Race-Training/)
 
 ## Training options
 
